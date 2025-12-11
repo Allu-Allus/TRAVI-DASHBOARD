@@ -1,0 +1,566 @@
+/* 
+
+.arrow {
+  color: green;
+  font-size: 14px;
+}
+
+.card1:hover {
+background: linear-gradient(135deg, #22C55E 0%, #064E3B 100%);
+  border-radius: 12px;
+
+
+}
+
+.card1:hover .card-title,
+.card1:hover .card-subtitle,
+.card1:hover .last-month,
+.card1:hover i,
+.card1:hover span {
+  color: white;
+}
+
+.card1:hover .arrow {
+  color: green !important;
+}
+
+.dashboard-content {
+  padding-left: 220px;
+}
+
+.card1 {
+  color: black;
+    background-color: #D1FAE5;
+
+  border-radius: 12px ;
+  border-color: #E2E8F0;
+
+}
+
+.card-subtitle {
+  color: #22C55E;
+  font-weight: 800;
+  font-size: 30px;
+}
+
+.card-title {
+  color: #064E3B;
+}
+
+.last-month {
+  color: #475569;
+  font-size: 14px;
+
+}
+
+.small-card-body {
+  padding: 5px !important;
+}
+
+
+#highchartscard {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  height: 450px; 
+
+}
+
+#calendercard {
+  border-radius: 12px;
+  width: 100%;
+  margin-top: 20px;
+  height: 450px; 
+    background-color: #F8FAFC;
+    color: #064E3B;
+
+
+}
+.row {
+  margin-left: 0;
+  margin-right: 0;
+  overflow-x: hidden;
+}
+
+.col-md-7, 
+.col-md-5 {
+  overflow: hidden;
+}
+.card {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+#overlap {
+  width: 100%;
+  max-width: 100%;
+}
+
+
+
+.demo-inline-calendar-card {
+  height: 280px;
+  overflow-y: hidden;
+box-shadow: none;
+}
+.demo-inline-calendar-card ::ng-deep .mat-calendar{
+  width: 100%;
+  background-color: #F8FAFC;
+}
+.demo-inline-calendar-card ::ng-deep .mat-calendar-header{
+  padding: 8px;
+  background-color: #F8FAFC;
+}
+.demo-inline-calendar-card ::ng-deep .mat-calendar-content{
+  padding: 0 8px;
+  background-color: #F8FAFC;
+}
+
+.demo-inline-calendar-card ::ng-deep .mat-calendar-table {
+  background-color: #F8FAFC;
+}
+
+.circle-progress {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: conic-gradient(#064E3B 0deg 234deg,
+      #e6e6e6 234deg 360deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+#overlap h6{
+  color: #064E3B;
+}
+
+.inner-text {
+  background: white;
+width: 35px;
+height: 35px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  color: #064E3B;
+  font-size: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+}
+.tablehead{
+  background-color: #064E3B;
+  color: #FFFFFF;
+}
+.tablebody{
+  background-color: #F1F5F9;
+}
+thead tr {
+  border-top: 2px solid #ccc;
+  border-bottom: 2px solid #ccc;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+}
+
+td img {
+  width: 55px;
+  height: 35px;
+  border-radius: 5px;
+  vertical-align: middle;
+  object-fit: cover;
+}
+
+#coursepurchase-card {
+  margin-top: 20px;
+  border-radius: 12px;
+}
+.parent-wrapping{
+  padding-bottom: 100px;
+}
+.course-title {
+  font-size: 22px;
+  font-weight: 600px;
+}
+
+.icon-btn {
+  width: 35px;
+  height: 35px;
+  background: #F8FAF9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.icon-btn i {
+  font-size: 16px;
+  color: #064E3B;
+}
+
+.status-btn {
+  display: inline-block;
+  padding: 5px 18px;
+  background-color: #064E3B;
+color: #FFFFFF;
+  border-radius: 20px;
+}
+
+.chart-card-header {
+  width: 100%;
+}
+
+.chart-card-header h5 {
+  margin: 0;
+  font-weight: 600;
+  color: #064E3B;
+}
+
+.chart-icon {
+  display: flex;
+  background: #F8FAF9;
+  border-radius: 20px;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+    color: #064E3B;
+
+} */
+
+.dashboard-content {
+  margin-left: 220px;
+  margin-top: 64px;
+  padding: 20px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+
+.arrow {
+  color: green;
+  font-size: 14px;
+}
+
+.card1 {
+  color: black;
+  background-color: #D1FAE5;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  transition: all 0.3s ease;
+}
+
+.card1:hover {
+  background: linear-gradient(135deg, #22C55E 0%, #064E3B 100%);
+  border-radius: 12px;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card1:hover .card-title,
+.card1:hover .card-subtitle,
+.card1:hover .last-month,
+.card1:hover i,
+.card1:hover span {
+  color: white;
+}
+
+.card1:hover .arrow {
+  color: #10B981 !important;
+}
+
+.card-subtitle {
+  color: #22C55E;
+  font-weight: 800;
+  font-size: 30px;
+  margin: 0;
+}
+
+.card-title {
+  color: #064E3B;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.last-month {
+  color: #475569;
+  font-size: 14px;
+}
+
+
+.row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.row-equal-height {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-md-7, 
+.col-md-5 {
+  overflow: hidden;
+}
+
+.card {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  border: 1px solid #E2E8F0;
+}
+
+#highchartscard {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  height: 450px;
+  background-color: #FFFFFF;
+}
+
+#calendercard {
+  border-radius: 12px;
+  width: 100%;
+  margin-top: 20px;
+  height: 450px;
+  background-color: #F8FAFC;
+  color: #064E3B;
+}
+
+#overlap {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 10px;
+  background-color: #FFFFFF;
+}
+
+.small-card-body {
+  padding: 15px !important;
+}
+.chart-card-header {
+  width: 100%;
+}
+
+.chart-card-header h5 {
+  margin: 0;
+  font-weight: 600;
+  color: #064E3B;
+  font-size: 18px;
+}
+
+.chart-icon {
+  display: flex;
+  background: #F8FAF9;
+  border-radius: 20px;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  color: #064E3B;
+  transition: all 0.3s ease;
+}
+
+.chart-icon:hover {
+  background: #E2E8F0;
+}
+
+
+.demo-inline-calendar-card {
+  height: 280px;
+  overflow-y: hidden;
+  box-shadow: none;
+  background-color: transparent;
+}
+
+.demo-inline-calendar-card ::ng-deep .mat-calendar {
+  width: 100%;
+  background-color: #F8FAFC;
+}
+
+.demo-inline-calendar-card ::ng-deep .mat-calendar-header {
+  padding: 8px;
+  background-color: #F8FAFC;
+}
+
+.demo-inline-calendar-card ::ng-deep .mat-calendar-content {
+  padding: 0 8px;
+  background-color: #F8FAFC;
+}
+
+.demo-inline-calendar-card ::ng-deep .mat-calendar-table {
+  background-color: #F8FAFC;
+}
+
+.circle-progress {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: conic-gradient(#064E3B 0deg 234deg, #e6e6e6 234deg 360deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+#overlap h6 {
+  color: #064E3B;
+  margin: 0 0 5px 0;
+  font-size: 14px;
+}
+
+.inner-text {
+  background: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  color: #064E3B;
+  font-size: 12px;
+}
+
+
+#coursepurchase-card {
+  margin-top: 20px;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+}
+
+.course-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #064E3B;
+  margin: 0;
+}
+
+.icon-btn {
+  width: 35px;
+  height: 35px;
+  background: #F8FAF9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.icon-btn:hover {
+  background: #E2E8F0;
+}
+
+.icon-btn i {
+  font-size: 16px;
+  color: #064E3B;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tablehead {
+  background-color: #064E3B;
+  color: #FFFFFF;
+}
+
+.tablebody {
+  background-color: #F1F5F9;
+}
+
+thead tr {
+  border-top: 2px solid #ccc;
+  border-bottom: 2px solid #ccc;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  font-weight: 600;
+}
+
+td img {
+  width: 55px;
+  height: 35px;
+  border-radius: 5px;
+  margin-right: 10px;
+  vertical-align: middle;
+  object-fit: cover;
+}
+
+.status-btn {
+  display: inline-block;
+  padding: 5px 18px;
+  background-color: #064E3B;
+  color: #FFFFFF;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+
+  
+  .dashboard-content {
+    margin-left: 70px;
+    margin-top: 60px;
+    padding: 15px;
+  }
+  
+  .card-subtitle {
+    font-size: 26px;
+  }
+  
+  .card-title {
+    font-size: 14px;
+  }
+  
+  #highchartscard,
+  #calendercard {
+    height: 400px;
+  }
+  
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  th,
+  td {
+    padding: 10px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  
+  td img {
+    width: 45px;
+    height: 30px;
+  }
+  
+  .status-btn {
+    padding: 4px 14px;
+    font-size: 12px;
+  }
+  
+  .course-title {
+    font-size: 18px;
+  }
+}

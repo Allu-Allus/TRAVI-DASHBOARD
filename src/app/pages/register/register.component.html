@@ -1,0 +1,68 @@
+
+<!-- <app-sidebar></app-sidebar> -->
+
+<div id="login" class="container-fluid d-flex justify-content-center align-items-center min-vh-100 ">
+  <div class="card p-4 shadow" style="max-width: 800px; width: 100%;">
+    <div class="card-body">
+
+      <h5 class="card-title text-center mb-4">Register Page</h5>
+
+      <form [formGroup]="profileForm" (ngSubmit)="submitForm()" >
+        <div class="row g-4">
+
+          <div class=" leftregister-box col-md-6">
+           
+
+            <div class="mb-3">
+              <label>Username</label>
+              <input type="text" class="form-control" placeholder="Enter Your Username" formControlName="userName">
+              <small class="text-danger" *ngIf="profileForm.get('userName')?.touched && profileForm.get('userName')?.hasError('required')">Username is required</small>
+            </div>
+
+            <div class="mb-3">
+              <label>Password</label>
+              <input type="password" class="form-control" placeholder="Enter Your Password" formControlName="password">
+              <small class="text-danger" *ngIf="profileForm.get('password')?.touched && profileForm.get('password')?.hasError('required')">Password is required</small>
+            </div>
+
+          </div>
+
+          <div class="rightregister-box col-md-6">
+           
+
+            <div class=" mb-3">
+              <label>Email</label>
+              <input type="email" class="form-control" placeholder="Enter Your Email" formControlName="email">
+                            <small class="text-danger" *ngIf="profileForm.get('email')?.touched && profileForm.get('email')?.hasError('required')">Emailis required</small>
+
+            </div>
+
+            <div class="mb-3">
+              <label>Confirm Password</label>
+              <input type="password" class="form-control" placeholder="Confirm Your Password" formControlName="cpassword">
+                            <small class="text-danger" *ngIf="profileForm.get('cpassword')?.touched && profileForm.get('cpassword')?.hasError('required')">Phone number is required</small>
+
+            </div>
+
+         
+          </div>
+
+        
+
+        </div>
+
+        <div class="text-center mt-3">
+          <button id="loginbtn" type="submit" class="btn  px-5">Register</button>
+        </div>
+      </form>
+
+      <div class=" acc d-flex justify-content-center align-items-center mt-3">
+        <p class=" mb-0 me-2">Already have an account?</p>
+        <a (click)="navigateToLogin()">Login</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+

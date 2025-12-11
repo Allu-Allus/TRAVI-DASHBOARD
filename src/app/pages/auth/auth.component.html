@@ -1,0 +1,52 @@
+<div class="row no-gutters full-height">
+    <div class="col-md-6 left-bg">
+        <div class="circles"></div>
+    </div>
+    <div class="col-md-6 right-bg">
+        <div class="circles"></div>
+    </div>
+    <div class="center-card">
+        <div class="card-inner">
+
+            <div class="card-body">
+
+                <div class="row no-gutters card-height">
+                    <div class="col-md-6 cardleft-bg">
+                        <img src="https://i.pinimg.com/1200x/20/0d/c8/200dc8985de0ed31a1885fc8e64235b7.jpg" alt="">
+                    </div>
+                    <div class="col-md-6 cardright-bg d-flex justify-content-center align-items-center ">
+
+                        <div class=" login-box ">
+                            <h5 class="card-title text-center mb-3">Login Page</h5>
+                            <form [formGroup]="profileForm" (ngSubmit)="login()" >
+                                <div class="mb-3">
+                                    <label for="">Username</label>
+                                    <input type="text" placeholder="Enter Your Username" formControlName="username">
+                                    <small class="text-danger"
+                                        *ngIf="profileForm.get('username')?.touched && profileForm.get('username')?.hasError('required')">Username
+                                        required</small>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="">Password</label>
+                                    <input type="password" placeholder="Enter Your Password" formControlName="password">
+                                    <small class="text-danger"
+                                        *ngIf="profileForm.get('password')?.touched && profileForm.get('password')?.hasError('required')">Password
+                                        required</small>
+
+
+                                </div>
+                                <button type="submit" class="btn" id="loginbtn">Login</button>
+                            </form>
+                            <div class=" text-center mt-3">
+                                <p class="justify-content-center align-items-center mt-3">Don't have an account ?</p>
+                                <a (click)="navigateToPage('/register')">Register</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

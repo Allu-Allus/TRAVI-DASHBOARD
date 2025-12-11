@@ -1,0 +1,175 @@
+/* .settings{
+  background-image: url("https://i.pinimg.com/736x/aa/54/8f/aa548f1039ece0df53d50153a1adae07.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+.parent-wrapping {
+    padding-left: 220px;   
+}
+
+
+.profile-image {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    border: 3px solid #e3e3e3;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card{
+  border: none;
+  border-radius: 16px;
+  padding: 25px;
+  margin-top: 70px;
+}
+.section-title{
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #0b5345;
+}
+.form-control, textarea{
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+  transition: all 0.2s ease-in-out;
+}
+.form-label{
+  font-weight: 600;
+}
+
+.btn-success {
+  background-color: #0b5345;
+  border-radius: 8px;
+  padding: 8px 18px;
+}
+
+
+
+
+.cancel-btn {
+  border: 2px solid #084c3d;
+  background-color: #ffffff;
+  color: #084c3d;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 8px;
+}
+.mb-3 {
+  margin-bottom: 20px !important;
+}
+
+.container {
+  padding-bottom: 30px;
+}
+.change-photo-btn {
+  border: 1.5px solid #0b5345;
+  color: #0b5345;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+} */
+
+body {
+  background-color: #F1F5F9;
+  margin: 0;
+  padding: 0;
+}
+
+.parent-wrapping {
+  padding-left: 220px;
+  transition: padding-left 0.3s;
+}
+
+.settings {
+  background-image: url("https://i.pinimg.com/736x/aa/54/8f/aa548f1039ece0df53d50153a1adae07.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.profile-image {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e3e3e3;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  padding: 25px;
+  margin-top: 70px;
+  background: rgba(255,255,255,0.95);
+}
+
+.form-control, textarea {
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.btn-success {
+  background-color: #0b5345;
+  border-radius: 8px;
+  padding: 8px 18px;
+}
+
+.cancel-btn {
+  border: 2px solid #084c3d;
+  background-color: #ffffff;
+  color: #084c3d;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 8px;
+}
+
+.change-photo-btn {
+  border: 1.5px solid #0b5345;
+  color: #0b5345;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+
+@media (max-width: 768px) {
+  .parent-wrapping {
+    padding-left: 70px;
+  }
+  .card {
+    margin-top: 30px;
+    padding: 20px;
+  }
+  .profile-image {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 480px) {
+  .parent-wrapping {
+    padding-left: 60px;
+  }
+  .card {
+    margin-top: 20px;
+    padding: 15px;
+  }
+  .profile-image {
+    width: 80px;
+    height: 80px;
+  }
+}

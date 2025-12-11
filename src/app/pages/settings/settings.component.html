@@ -1,0 +1,211 @@
+<!-- <app-sidebar></app-sidebar>
+  <div class="parent-wrapping">
+     <app-header></app-header>
+
+
+
+
+<div class="settings container  ">
+  <div class="row justify-content-center ">
+    
+    <div class="col-lg-8 mt-4">
+      <div class="card p-4 shadow-sm rounded-4">
+
+        <div class="text-center mb-4">
+          <img 
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSS4fOLJCLlHQeB_7YYpHp_s2tOJOYsINL0w&s"
+            alt="Profile"
+            class="profile-image"
+          />
+          <div>
+          <button class="btn change-photo-btn btn-sm mt-2">Change Photo</button>
+
+          </div>
+        </div>
+
+        <form [formGroup]="profileForm" (ngSubmit)="submitForm()">
+
+          <div class="row">
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-control" placeholder="Enter first name" formControlName="firstName">
+              <small class="text-danger" *ngIf="profileForm.get('firstName')?.touched && profileForm.get('firstName')?.hasError('required')">First name is required</small>
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-control" placeholder="Enter last name" formControlName="lastName">
+                            <small class="text-danger" *ngIf="profileForm.get('lastName')?.touched && profileForm.get('lastName')?.hasError('required')">
+                Last name is required.
+              </small>
+
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Enter email" formControlName="email">
+                   <small class="text-danger" *ngIf="profileForm.get('email')?.touched && profileForm.get('email')?.hasError('required')">
+                Email is required.
+              </small>
+              <small class="text-danger" *ngIf="profileForm.get('email')?.hasError('email')">
+                Enter a valid email address.
+              </small>
+
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Phone Number</label>
+              <input type="text" class="form-control" placeholder="Enter phone number" formControlName="phone">
+                              <small class="text-danger" *ngIf="profileForm.get('phone')?.touched && profileForm.get('phone')?.hasError('required')">
+                Phone number is required.
+              </small>
+              <small class="text-danger" *ngIf="profileForm.get('phone')?.hasError('pattern')">
+                Enter a valid 10-digit number.
+              </small>
+
+            </div>
+
+            <div class="col-md-12 mb-3">
+              <label class="form-label">Address</label>
+              <textarea class="form-control" rows="2" placeholder="Enter address" formControlName="address"></textarea>
+                   <small class="text-danger" *ngIf="profileForm.get('address')?.touched && profileForm.get('address')?.hasError('required')">
+                Address is required.
+              </small>
+
+            </div>
+
+         <div class="col-md-6 mb-3">
+  <label class="form-label">Date of Birth</label>
+  <input type="date" class="form-control" formControlName="dob">
+  <small class="text-danger" *ngIf="profileForm.get('dob')?.touched && profileForm.get('dob')?.hasError('required')">
+    Date of birth is required.
+  </small>
+</div>
+
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Location</label>
+              <input type="text" class="form-control" placeholder="Enter location" formControlName="location">
+                       <small class="text-danger" *ngIf="profileForm.get('location')?.touched && profileForm.get('location')?.hasError('required')">
+                Location is required.
+              </small>
+
+            </div>
+
+          </div>
+
+          <div class="d-flex justify-content-end gap-2 mt-3">
+            <button type="button" class="cancel-btn btn " (click)="cancel()">Cancel</button>
+            <button type="submit" class="btn btn-success" [disabled]="profileForm.invalid">Save Changes</button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  </div> -->
+  <app-sidebar></app-sidebar>
+<div class="parent-wrapping">
+  <app-header></app-header>
+
+  <div class="settings container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10 col-sm-12 mt-4">
+        <div class="card p-4 shadow-sm rounded-4">
+
+          <!-- Profile Picture -->
+          <div class="text-center mb-4">
+            <img 
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSS4fOLJCLlHQeB_7YYpHp_s2tOJOYsINL0w&s"
+              alt="Profile"
+              class="profile-image"
+            />
+            <div>
+              <button class="btn change-photo-btn btn-sm mt-2">Change Photo</button>
+            </div>
+          </div>
+
+          <!-- Profile Form -->
+          <form [formGroup]="profileForm" (ngSubmit)="submitForm()">
+            <div class="row">
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-control" placeholder="Enter first name" formControlName="firstName">
+                <small class="text-danger" *ngIf="profileForm.get('firstName')?.touched && profileForm.get('firstName')?.hasError('required')">
+                  First name is required
+                </small>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-control" placeholder="Enter last name" formControlName="lastName">
+                <small class="text-danger" *ngIf="profileForm.get('lastName')?.touched && profileForm.get('lastName')?.hasError('required')">
+                  Last name is required.
+                </small>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Enter email" formControlName="email">
+                <small class="text-danger" *ngIf="profileForm.get('email')?.touched && profileForm.get('email')?.hasError('required')">
+                  Email is required.
+                </small>
+                <small class="text-danger" *ngIf="profileForm.get('email')?.hasError('email')">
+                  Enter a valid email address.
+                </small>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="text" class="form-control" placeholder="Enter phone number" formControlName="phone">
+                <small class="text-danger" *ngIf="profileForm.get('phone')?.touched && profileForm.get('phone')?.hasError('required')">
+                  Phone number is required.
+                </small>
+                <small class="text-danger" *ngIf="profileForm.get('phone')?.hasError('pattern')">
+                  Enter a valid 10-digit number.
+                </small>
+              </div>
+
+              <div class="col-md-12 mb-3">
+                <label class="form-label">Address</label>
+                <textarea class="form-control" rows="2" placeholder="Enter address" formControlName="address"></textarea>
+                <small class="text-danger" *ngIf="profileForm.get('address')?.touched && profileForm.get('address')?.hasError('required')">
+                  Address is required.
+                </small>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Date of Birth</label>
+                <input type="date" class="form-control" formControlName="dob">
+                <small class="text-danger" *ngIf="profileForm.get('dob')?.touched && profileForm.get('dob')?.hasError('required')">
+                  Date of birth is required.
+                </small>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Location</label>
+                <input type="text" class="form-control" placeholder="Enter location" formControlName="location">
+                <small class="text-danger" *ngIf="profileForm.get('location')?.touched && profileForm.get('location')?.hasError('required')">
+                  Location is required.
+                </small>
+              </div>
+
+            </div>
+
+            <div class="d-flex justify-content-end gap-2 mt-3">
+              <button type="button" class="cancel-btn btn" (click)="cancel()">Cancel</button>
+              <button type="submit" class="btn btn-success" [disabled]="profileForm.invalid">Save Changes</button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

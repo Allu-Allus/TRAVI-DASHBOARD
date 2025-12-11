@@ -1,0 +1,57 @@
+.card{
+background: radial-gradient(circle at center, #0b5345 0%, #062e26 70%, #021914 100%);
+       
+ 
+}
+.card-title {
+    color: white;
+}
+.leftregister-box,.rightregister-box{
+   
+    color: white;
+}
+.leftregister-box label , .rightregister-box label, .address label,.acc p {
+    color: #d0d0d0;
+    font-size: 13px;
+    
+}
+.acc a{
+    text-decoration: none;
+    color: #FBBF24;
+    cursor: pointer;
+}
+#loginbtn{
+    background-color: #FBBF24;
+    color: white;
+}
+.leftregister-box input,.rightregister-box input,.address textarea{
+   width: 100%;
+    border: 1px solid #2a6b66;
+     padding: 12px;
+    border-radius: 6px;
+    outline: none;
+    margin-top: 5px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-size: 14px;
+}
+
+.leftregister-box ::placeholder{
+        color: #7a9b98;
+
+}
+.rightregister-box ::placeholder{
+        color: #7a9b98;
+
+}
+
+#login {
+    background-image: url("https://i.pinimg.com/736x/f6/ca/ab/f6caab813fa1ac2f12a92e5bccc0b603.jpg");
+    background-repeat: no-repeat;        
+    background-size: cover;              
+    background-position: center center;  
+    background-attachment: fixed;        
+    width: 100vw;
+    height: 100vh;
+}
+

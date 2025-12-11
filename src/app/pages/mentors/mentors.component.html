@@ -1,0 +1,114 @@
+<app-sidebar></app-sidebar>
+
+<!-- body -->
+<div class="parent-wrapping">
+
+ <app-header></app-header>
+
+  <!-- card1 -->
+  <div class="container mt-4">
+    <div class="row g-3 mentor-stats">
+
+      <!-- Total Mentors -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card stats-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Total Mentors</h5>
+            <h3 class="card-number">45</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Mentors -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card stats-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Active Mentors</h5>
+            <h3 class="card-number">32</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Courses Assigned -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card stats-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Courses Assigned</h5>
+            <h3 class="card-number">50</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Rated Mentors -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card stats-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Top Rated Mentors</h5>
+            <h3 class="card-number">10</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- table -->
+  <div id="coursepurchase-card" class="card">
+    <div class="card-body">
+      <div class="row align-items-center justify-content-between mb-3">
+        <div class="col-auto">
+          <h3 class="course-title">List of Mentors </h3>
+
+        </div>
+        <div class="col-auto d-flex gap-2">
+          <span class="icon-btn"> <i class="fa-solid fa-arrow-rotate-right"></i></span>
+          <span class="icon-btn"> <i class="fa-solid fa-expand"></i></span>
+        </div>
+
+      </div>
+      <div class="">
+        <table>
+          <thead class="tablehead">
+            <tr>
+              <th>Mentors Name</th>
+              <th>Course</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Status/Active</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody class="tablebody">
+            <tr>
+              <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCEA-EgV4ocW1dEvqPyYwau7oDdeZSXzKkw&s"
+                  alt="">
+                Nick
+              </td>
+              <td>Digital Marketing</td>
+              <td>nickjonas&#64;gmail.com</td>
+              <td>8974585246</td>
+              <td><span class="status-active">Active</span></td>
+              <td><button class="action-btn-remove">Remove</button></td>
+            </tr>
+            <tr>
+              <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCEA-EgV4ocW1dEvqPyYwau7oDdeZSXzKkw&s"
+                  alt="">
+                Nick
+              </td>
+              <td>Digital Marketing</td>
+              <td>nickjonas&#64;gmail.com</td>
+              <td>8974585246</td>
+              <td><span class="status-inactive">Inactive</span></td>
+              <td><button class="action-btn-remove">Remove</button></td>
+            </tr>
+
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

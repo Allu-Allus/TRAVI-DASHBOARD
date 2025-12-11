@@ -1,0 +1,257 @@
+/* 
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+}
+.tablehead{
+  background-color: #064E3B;
+  color: #FFFFFF;
+}
+.tablebody{
+  background-color: #F1F5F9;
+}
+thead tr {
+  border-top: 2px solid #ccc;
+  border-bottom: 2px solid #ccc;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+}
+
+td img {
+  width: 55px;
+  height: 35px;
+  border-radius: 5px;
+  vertical-align: middle;
+  object-fit: cover;
+}
+
+#coursepurchase-card {
+ margin: 20px;
+}
+.parent-wrapping{
+    
+  padding-bottom: 20px;
+  padding-left: 220px;
+}
+.course-title {
+  font-size: 22px;
+  font-weight: 600px;
+}
+
+.icon-btn {
+  width: 35px;
+  height: 35px;
+  background: #F8FAF9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.icon-btn i {
+  font-size: 16px;
+  color: #064E3B;
+}
+
+.status-btn {
+  display: inline-block;
+  padding: 5px 18px;
+  background: #e4e4e4;
+  border-radius: 20px;
+} */
+
+
+.parent-wrapping {
+  padding-left: 220px;   
+  padding-right: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+#coursepurchase-card {
+  margin: 60px;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tablehead {
+  background-color: #064E3B;
+  color: #FFFFFF;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+thead tr {
+  border-bottom: 2px solid #ccc;
+}
+
+tbody tr:hover {
+  background: #F1F5F9;
+}
+
+td img {
+  width: 45px;
+  height: 35px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.status-btn {
+  display: inline-block;
+  padding: 6px 18px;
+  background: #D1FAE5;
+  border-radius: 20px;
+  color: #064E3B;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+
+.icon-btn {
+  width: 35px;
+  height: 35px;
+  background: #F8FAF9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.icon-btn:hover {
+  background: #E2E8F0;
+}
+
+.icon-btn i {
+  font-size: 16px;
+  color: #064E3B;
+}
+
+.course-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+
+@media (max-width: 992px) {
+
+  .parent-wrapping {
+    padding-left: 150px;
+  }
+
+  th, td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  td img {
+    width: 40px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .parent-wrapping {
+    padding-left: 80px;  
+    padding-right: 10px;
+  }
+
+  #coursepurchase-card {
+    margin: 10px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;     
+    scrollbar-width: thin;
+  }
+
+  th, td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  td img {
+    width: 38px;
+    height: 28px;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .parent-wrapping {
+    padding-left: 65px;
+    padding-right: 5px;
+  }
+
+  .course-title {
+    font-size: 18px;
+  }
+
+  th, td {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  td img {
+    width: 32px;
+    height: 24px;
+  }
+
+  .status-btn {
+    padding: 4px 14px;
+    font-size: 11px;
+  }
+
+  .icon-btn {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .parent-wrapping {
+    padding-left: 55px;
+  }
+
+  th, td {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+
+  td img {
+    width: 28px;
+    height: 20px;
+  }
+}
