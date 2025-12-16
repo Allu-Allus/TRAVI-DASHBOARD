@@ -18,13 +18,15 @@
 
                         <div class=" login-box ">
                             <h5 class="card-title text-center mb-3">Login Page</h5>
-                            <form [formGroup]="profileForm" (ngSubmit)="login()" >
+                            <form [formGroup]="profileForm" (ngSubmit)="login()">
                                 <div class="mb-3">
                                     <label for="">Username</label>
                                     <input type="text" placeholder="Enter Your Username" formControlName="username">
+
                                     <small class="text-danger"
                                         *ngIf="profileForm.get('username')?.touched && profileForm.get('username')?.hasError('required')">Username
                                         required</small>
+
                                 </div>
                                 <div class="mb-3">
                                     <label for="">Password</label>
